@@ -2,9 +2,9 @@
 
 **Give it a GitHub issue. It finds the root cause with every code citation checked against the source, then tells you which open pull request fixes it, and whether that PR actually merges.**
 
-[Live demo](https://escalation-gate-rdeepak.vercel.app) · [Videos](https://escalation-gate-rdeepak.vercel.app/#watch) · [Example packet](https://escalation-gate-rdeepak.vercel.app/packets/hiring-agent-424.html) · [Repo board](https://escalation-gate-rdeepak.vercel.app/hiring-agent/) · [Upstream fix it found (PR #480)](https://github.com/interviewstreet/hiring-agent/pull/480)
+[Live demo](https://gate.outbuiltit.com) · [Videos](https://gate.outbuiltit.com/#watch) · [Example packet](https://gate.outbuiltit.com/packets/hiring-agent-424.html) · [Repo board](https://gate.outbuiltit.com/hiring-agent/) · [Upstream fix it found (PR #480)](https://github.com/interviewstreet/hiring-agent/pull/480)
 
-[![The explainer video](site/video/explainer.jpg)](https://escalation-gate-rdeepak.vercel.app/#watch)
+[![The explainer video](site/video/explainer.jpg)](https://gate.outbuiltit.com/#watch)
 
 ## Why
 
@@ -16,7 +16,7 @@ On hiring-agent issue **#424** (the same résumé scores differently between run
 
 - **Root cause, with 6 of 6 citations verified against the code:** `github.py` labels each repo `project_type`, the project-selection step drops the label, and `transform.py` never prints it, so the rubric scores by a label the grader never sees.
 - **192 open PRs → 25** that touch the cited lines (SQL, no model) → **merge #425**, which fixes the cause and merges clean. #415 also fixes it but conflicts. #242, #414 and #462 fix it partly.
-- **$0.41 in total** on Sonnet. [The packet](https://escalation-gate-rdeepak.vercel.app/packets/hiring-agent-424.html).
+- **$0.41 in total** on Sonnet. [The packet](https://gate.outbuiltit.com/packets/hiring-agent-424.html).
 
 Things it caught that I didn't expect:
 
